@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT-GEN 반도체 인재양성 부트캠프</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="결과가 증명하는 반도체 실무 교육의 완성. 동양미래대학교 반도체 인재양성 사업단에서 수강 신청 전환율 극대화를 위해 설계된 차세대 교육 트랙 매칭 및 하이테크 인프라 쇼케이스 랜딩 페이지.">
+  <meta name="keywords" content="반도체, 부트캠프, 동양미래대학교, 반도체공학, 회로설계, 장비엔지니어링, 클린룸, 마이크로디그리">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            spaceNavy: {
+              DEFAULT: '#0B1120',
+              light: '#172033',
+              dark: '#05070D',
+            },
+            electricBlue: {
+              DEFAULT: '#3B82F6',
+              light: '#60A5FA',
+              dark: '#2563EB',
+            },
+            neonCyan: {
+              DEFAULT: '#06B6D4',
+              light: '#22D3EE',
+              dark: '#0891B2',
+            },
+            lightGray: '#F3F4F6',
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'scroll': 'scroll 30s linear infinite',
+            'spin-slow': 'spin 12s linear infinite',
+          },
+          keyframes: {
+            scroll: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-50%)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="selection:bg-neonCyan/30 selection:text-white">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-white/95 backdrop-blur-sm border-b border-gray-200 py-4 shadow-sm">
+    <div class="container mx-auto px-6 max-w-6xl flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 text-gray-900 font-extrabold text-base md:text-lg tracking-wider font-tech">
+        <i data-lucide="cpu" class="w-6 h-6 text-blue-700 animate-pulse"></i>
+        <span>동양미래대학교 <span class="text-blue-700">반도체 부트캠프사업단</span></span>
+      </a>
+
+      <!-- Links -->
+      <div class="hidden md:flex items-center gap-8 text-sm font-bold text-gray-500">
+        <a href="#" class="hover:text-blue-700 transition-colors">Home</a>
+        <a href="#recommend" class="hover:text-blue-700 transition-colors">Track Finder</a>
+        <a href="#curriculum" class="hover:text-blue-700 transition-colors">Curriculum</a>
+        <a href="#facilities" class="hover:text-blue-700 transition-colors">Facilities</a>
+        <a href="#board" class="hover:text-blue-700 transition-colors">Board</a>
+      </div>
+
+      <!-- Action Button -->
+      <div>
+        <a href="#recommend" class="px-5 py-2.5 rounded-lg bg-blue-700 text-white hover:bg-blue-800 text-xs md:text-sm font-bold tracking-wide transition-all shadow-md">
+          지원 트랙 추천받기
+        </a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ==================== HERO & SOCIAL PROOF ==================== -->
+  <section class="relative min-h-[90vh] flex flex-col justify-between overflow-hidden bg-white pt-28 pb-12 border-b border-gray-200">
+    <!-- SVG Circuit Animation Background (Light Theme) -->
+    <div class="absolute inset-0 pointer-events-none opacity-30 z-0">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="circuitGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#1D4ED8" />
+            <stop offset="100%" stopColor="#0891B2" />
+          </linearGradient>
+          <filter id="glowLight">
+            <feGaussianBlur stdDeviation="2" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+          </filter>
+        </defs>
+        <path d="M 0 150 Q 200 220 300 150 T 600 300 T 900 150 T 1200 450 T 1600 150 T 2000 300" 
+              fill="none" stroke="url(#circuitGradLight)" stroke-width="2" class="circuit-line" filter="url(#glowLight)" />
+        <path d="M 100 850 Q 400 650 700 850 T 1300 750 T 2000 950" 
+              fill="none" stroke="url(#circuitGradLight)" stroke-width="2.5" class="circuit-line" filter="url(#glowLight)" />
+        <path d="M 200 350 L 400 550 L 800 500 L 1100 650 L 1500 550 L 1900 750" 
+              fill="none" stroke="url(#circuitGradLight)" stroke-width="1.5" class="circuit-line" filter="url(#glowLight)" />
+        
+        <circle cx="300" cy="150" r="4.5" fill="#0891B2" filter="url(#glowLight)" />
+        <circle cx="700" cy="850" r="5" fill="#1D4ED8" filter="url(#glowLight)" />
+        <circle cx="1100" cy="650" r="4.5" fill="#0891B2" filter="url(#glowLight)" />
+      </svg>
+    </div>
+
+    <!-- Soft Ambient Lights (Light Theme) -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-gradient-to-tr from-blue-100/60 to-cyan-100/60 blur-[120px] pointer-events-none z-0"></div>
+
+    <!-- Main Hero Content -->
+    <div class="container mx-auto px-6 flex flex-col justify-center items-center flex-grow text-center z-10 mt-16 md:mt-24">
+      <!-- Subtitle Accent Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs md:text-sm font-bold tracking-wider mb-8 shadow-sm">
+        <i data-lucide="award" class="w-4 h-4"></i>
+        국가첨단전략산업 인재양성 부트캠프
+      </div>
+
+      <!-- Typed Main Copy -->
+      <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-tight max-w-4xl min-h-[90px] md:min-h-[144px] text-gray-900">
+        <span id="typing-title" class="text-gray-900 drop-shadow-sm typing-cursor"></span>
+      </h1>
+
+      <!-- Supporting description -->
+      <p id="hero-desc" class="text-gray-600 max-w-2xl text-base md:text-lg mt-6 mb-12 font-medium leading-relaxed opacity-0 transition-opacity duration-1000">
+        단순한 지식 전달을 넘어, 고가의 반도체 실습 인프라와 기업 맞춤형 커리큘럼으로 
+        취업 시장에서 독보적인 경쟁력을 갖춘 인재를 양성합니다.
+      </p>
+
+      <!-- Dashboard CountUp Metrics -->
+      <div id="metrics-dashboard" class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 w-full max-w-4xl bg-white p-8 rounded-2xl border border-gray-200 shadow-[0_8px_30px_rgb(0,0,0,0.06)] opacity-0 translate-y-10 transition-all duration-1000">
+        <!-- Card 1 -->
+        <div class="flex flex-col items-center p-4">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-700 mb-4 border border-blue-100 shadow-sm">
+            <i data-lucide="users" class="w-7 h-7"></i>
+          </div>
+          <span class="text-gray-500 text-sm font-bold">누적 수료생</span>
+          <span class="text-4xl md:text-5xl font-extrabold text-gray-900 mt-2"><span class="countup" data-target="500">0</span>+</span>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col items-center p-4 border-y md:border-y-0 md:border-x border-gray-100">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-700 mb-4 border border-blue-100 shadow-sm">
+            <i data-lucide="target" class="w-7 h-7"></i>
+          </div>
+          <span class="text-gray-500 text-sm font-bold">취업 성공률</span>
+          <span class="text-4xl md:text-5xl font-extrabold text-blue-700 mt-2"><span class="countup" data-target="85">0</span>%</span>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flex flex-col items-center p-4">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-700 mb-4 border border-blue-100 shadow-sm">
+            <i data-lucide="building-2" class="w-7 h-7"></i>
+          </div>
+          <span class="text-gray-500 text-sm font-bold">글로벌 협력기업</span>
+          <span class="text-4xl md:text-5xl font-extrabold text-gray-900 mt-2"><span class="countup" data-target="50">0</span>+</span>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#recommend" class="mt-12 animate-bounce cursor-pointer flex flex-col items-center text-gray-400 hover:text-blue-700 transition-colors">
+        <span class="text-xs tracking-wider uppercase mb-1 font-tech font-bold">Explore Tracks</span>
+        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+      </a>
+    </div>
+
+    <!-- Infinite Rolling Logo Banner -->
+    <div class="w-full overflow-hidden py-8 bg-gray-50 border-t border-gray-200 relative z-10 mt-12">
+      <!-- Soft gradients at edges -->
+      <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-gray-50 to-transparent z-20 pointer-events-none"></div>
+      <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-gray-50 to-transparent z-20 pointer-events-none"></div>
+
+      <!-- Scroll rows -->
+      <div class="flex w-[200%] animate-scroll items-center gap-12 whitespace-nowrap">
+        <!-- Loop 1 -->
+        <div class="flex justify-around min-w-full items-center gap-12 font-tech tracking-wider text-2xl text-gray-400">
+          <span class="font-extrabold text-gray-700">Lam Research</span>
+          <span class="font-black text-gray-500">ASML</span>
+          <span class="font-semibold text-blue-700">Samsung</span>
+          <span class="font-light tracking-widest text-red-600">SK hynix</span>
+          <span class="font-extrabold text-gray-700">ASM</span>
+          <span class="italic font-bold text-gray-600">Applied Materials</span>
+          <span class="font-semibold text-blue-700">Intel</span>
+          <span class="font-black text-gray-500">TSMC</span>
+        </div>
+        <!-- Loop 2 -->
+        <div class="flex justify-around min-w-full items-center gap-12 font-tech tracking-wider text-2xl text-gray-400">
+          <span class="font-extrabold text-gray-700">Lam Research</span>
+          <span class="font-black text-gray-500">ASML</span>
+          <span class="font-semibold text-blue-700">Samsung</span>
+          <span class="font-light tracking-widest text-red-600">SK hynix</span>
+          <span class="font-extrabold text-gray-700">ASM</span>
+          <span class="italic font-bold text-gray-600">Applied Materials</span>
+          <span class="font-semibold text-blue-700">Intel</span>
+          <span class="font-black text-gray-500">TSMC</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== INTERACTIVE TRACK FINDER (MBTI) ==================== -->
+  <section id="recommend" class="relative py-24 bg-spaceNavy-dark overflow-hidden border-t border-white/5">
+    <div class="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-neonCyan/5 blur-[120px] pointer-events-none z-0"></div>
+    <div class="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-electricBlue/5 blur-[120px] pointer-events-none z-0"></div>
+
+    <div class="container mx-auto px-6 max-w-4xl relative z-10">
+      <div class="text-center mb-16">
+        <span class="text-xs font-bold tracking-widest text-neonCyan uppercase font-tech">INTERACTIVE CURATION</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">나에게 딱 맞는 반도체 트랙 찾기</h2>
+        <p class="text-gray-400 text-sm md:text-base mt-3 max-w-xl mx-auto font-light">
+          복잡한 반도체 교육과정, 고민하지 마세요. 전공과 관심사에 맞춰 미래의 커리어 트랙을 추천해 드립니다.
+        </p>
+      </div>
+
+      <!-- Quiz progress bar -->
+      <div class="w-full max-w-md mx-auto bg-spaceNavy-light rounded-full h-1.5 mb-12 overflow-hidden border border-white/5">
+        <div id="quiz-progress" class="h-full bg-gradient-to-r from-electricBlue to-neonCyan transition-all duration-300" style="width: 33.3%;"></div>
+      </div>
+
+      <!-- Quiz Window Card -->
+      <div class="bg-spaceNavy-light/40 backdrop-blur-md border border-white/5 rounded-3xl p-8 md:p-12 neon-glow-cyan min-h-[420px] flex flex-col justify-center relative overflow-hidden">
+        
+        <!-- STEP 1: Major Select -->
+        <div id="quiz-step-1" class="transition-fade flex flex-col h-full justify-between fade-in">
+          <div class="text-center">
+            <span class="text-neonCyan font-bold text-sm tracking-wider font-tech">Q1. BACKGROUND</span>
+            <h3 class="text-xl md:text-2xl font-bold text-white mt-2 mb-8">나의 대학 전공 계열은 무엇인가요?</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto w-full">
+            <button onclick="selectMajor('stem')" class="group flex flex-col items-center justify-center p-8 rounded-2xl border border-white/10 bg-spaceNavy-light hover:border-electricBlue/50 hover:bg-spaceNavy transition-all text-center relative overflow-hidden">
+              <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-electricBlue to-neonCyan transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              <i data-lucide="cpu" class="w-12 h-12 text-gray-400 group-hover:text-neonCyan mb-4 transition-colors"></i>
+              <span class="text-lg font-bold text-white">이공계 계열</span>
+              <span class="text-gray-400 text-xs mt-2 font-light">공학, 자연과학, 컴퓨터, 전자 등 전공자</span>
+            </button>
+
+            <button onclick="selectMajor('non-stem')" class="group flex flex-col items-center justify-center p-8 rounded-2xl border border-white/10 bg-spaceNavy-light hover:border-electricBlue/50 hover:bg-spaceNavy transition-all text-center relative overflow-hidden">
+              <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-electricBlue to-neonCyan transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              <i data-lucide="book-open" class="w-12 h-12 text-gray-400 group-hover:text-purple-400 mb-4 transition-colors"></i>
+              <span class="text-lg font-bold text-white">인문/사회/예체능 계열</span>
+              <span class="text-gray-400 text-xs mt-2 font-light">어문, 경영, 사회과학, 디자인 등 비이공계</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Interest Select -->
+        <div id="quiz-step-2" class="transition-fade flex flex-col h-full justify-between hidden opacity-0 translate-x-10">
+          <div class="text-center">
+            <span class="text-neonCyan font-bold text-sm tracking-wider font-tech">Q2. INTEREST</span>
+            <h3 class="text-xl md:text-2xl font-bold text-white mt-2 mb-8">반도체 산업에서 가장 흥미를 느끼는 파트는?</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto w-full">
+            <button onclick="selectInterest('equipment')" class="group flex flex-col items-center justify-center p-8 rounded-2xl border border-white/10 bg-spaceNavy-light hover:border-electricBlue/50 hover:bg-spaceNavy transition-all text-center relative overflow-hidden">
+              <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-electricBlue to-neonCyan transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              <i data-lucide="layers" class="w-12 h-12 text-gray-400 group-hover:text-neonCyan mb-4 transition-colors"></i>
+              <span class="text-lg font-bold text-white">장비 엔지니어링</span>
+              <span class="text-gray-400 text-xs mt-2 font-light">FAB 장비 운영, 유지보수, 기계적 메커니즘 분석</span>
+            </button>
+
+            <button onclick="selectInterest('design')" class="group flex flex-col items-center justify-center p-8 rounded-2xl border border-white/10 bg-spaceNavy-light hover:border-electricBlue/50 hover:bg-spaceNavy transition-all text-center relative overflow-hidden">
+              <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-electricBlue to-neonCyan transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              <i data-lucide="cpu" class="w-12 h-12 text-gray-400 group-hover:text-electricBlue mb-4 transition-colors"></i>
+              <span class="text-lg font-bold text-white">회로 설계</span>
+              <span class="text-gray-400 text-xs mt-2 font-light">CAD 툴 활용, 집적 회로 디자인 및 시뮬레이션 검증</span>
+            </button>
+          </div>
+
+          <button onclick="prevStep(1)" class="mt-8 text-gray-400 hover:text-white text-sm flex items-center justify-center gap-1 mx-auto transition-colors">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> 이전 질문으로
+          </button>
+        </div>
+
+        <!-- STEP 3: Result Showcase -->
+        <div id="quiz-step-3" class="transition-fade flex flex-col md:flex-row items-center md:items-stretch gap-8 hidden opacity-0 scale-95">
+          <!-- Result Card Badge -->
+          <div class="md:w-1/3 flex flex-col justify-center items-center p-6 bg-spaceNavy-dark/60 rounded-2xl border border-white/5 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-neonCyan/10 rounded-full blur-2xl"></div>
+            <div id="result-icon-container" class="w-20 h-20 rounded-full bg-spaceNavy flex items-center justify-center mb-4 border border-white/10 shadow-lg">
+              <!-- Dynamically populated icon -->
+            </div>
+            <span id="result-badge" class="px-3 py-1 rounded-full bg-neonCyan/15 border border-neonCyan/30 text-neonCyan text-xs font-semibold tracking-wider uppercase font-tech">
+              추천 트랙
+            </span>
+            <p class="text-xs text-gray-400 mt-4 leading-relaxed">
+              선택 분석 결과에 기반한<br />최적의 학습 패스
+            </p>
+          </div>
+
+          <!-- Result Main info -->
+          <div class="md:w-2/3 flex flex-col justify-between text-left">
+            <div>
+              <h3 id="result-title" class="text-2xl font-extrabold text-white leading-snug">
+                반도체 교육 트랙
+              </h3>
+              <p id="result-subtitle" class="text-neonCyan text-sm font-semibold tracking-wide mt-1">
+                서브타이틀
+              </p>
+
+              <div class="mt-6 space-y-4">
+                <div>
+                  <span class="text-gray-400 text-xs block uppercase tracking-wider font-tech">추천 대상</span>
+                  <p id="result-target" class="text-gray-300 text-sm mt-0.5">대상 설명</p>
+                </div>
+                <div>
+                  <span class="text-gray-400 text-xs block uppercase tracking-wider font-tech">트랙 요약</span>
+                  <p id="result-desc" class="text-gray-400 text-sm mt-0.5 font-light leading-relaxed">요약 본문</p>
+                </div>
+                <div>
+                  <span class="text-gray-400 text-xs block uppercase tracking-wider font-tech">교육 기간</span>
+                  <p id="result-duration" class="text-gray-300 text-sm font-medium mt-0.5">교육 기간 세부내용</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills & Actions -->
+            <div class="mt-8">
+              <div id="result-skills" class="flex flex-wrap gap-2 mb-6">
+                <!-- Dynamically populated skills tags -->
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                <a href="#curriculum" class="flex-grow sm:flex-grow-0 px-6 py-3 rounded-xl bg-gradient-to-r from-electricBlue to-neonCyan text-white text-center font-bold text-sm hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                  상세 커리큘럼 보기 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <button onclick="resetQuiz()" class="px-5 py-3 rounded-xl border border-white/10 hover:border-white/20 text-gray-400 hover:text-white text-center font-semibold text-sm transition-colors flex items-center justify-center gap-1.5">
+                  <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> 테스트 다시하기
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== CURRICULUM SECTION ==================== -->
+  <section id="curriculum" class="relative py-24 bg-spaceNavy semiconductor-bg border-t border-white/5">
+    <div class="absolute top-0 right-1/4 w-[600px] h-[300px] bg-electricBlue/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="container mx-auto px-6 max-w-6xl relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-20">
+        <span class="text-xs font-bold tracking-widest text-neonCyan uppercase font-tech">CURRICULUM</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-2">반도체 핵심 교육과정</h2>
+        <div class="w-20 h-1 bg-gradient-to-r from-electricBlue to-neonCyan mx-auto mt-4 rounded-full"></div>
+        <p class="text-gray-400 text-sm md:text-base mt-4 max-w-xl mx-auto font-light">
+          실질적인 기술 습득과 취업을 목표로 기초부터 실무, 현장 인프라 실습 및 취업 연계까지 체계적인 3단계 커리큘럼을 운영합니다.
+        </p>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Card 1: 초급 마이크로디그리 -->
+        <div class="group flex flex-col justify-between rounded-3xl bg-spaceNavy-light/40 backdrop-blur-sm border border-white/10 p-8 hover:border-neonCyan/80 hover:shadow-[0_0_25px_rgba(168,85,247,0.15)] transition-all duration-300 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-white/20 to-transparent group-hover:via-neonCyan transition-all duration-300"></div>
+          <div>
+            <div class="flex items-start justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-spaceNavy-dark/80 border border-white/5 flex items-center justify-center shadow-inner group-hover:border-neonCyan/30 transition-colors">
+                <i data-lucide="book-open" class="w-8 h-8 text-purple-400"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-400 font-tech group-hover:text-neonCyan transition-colors">01</span>
+            </div>
+            
+            <div class="mt-6">
+              <span class="text-xs text-neonCyan font-bold uppercase tracking-wider font-tech">초급 과정 패스</span>
+              <h3 class="text-xl md:text-2xl font-black text-white mt-1 group-hover:text-neonCyan transition-colors flex items-center gap-1.5">
+                반도체 기초 마이크로디그리
+                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity text-neonCyan"></i>
+              </h3>
+              <span class="inline-block mt-2 text-xs font-semibold px-2.5 py-1 rounded bg-spaceNavy/5 border border-white/10 text-gray-400">
+                초급 2개 트랙 | 기초 개념 확립
+              </span>
+            </div>
+
+            <div class="mt-6 border-b border-white/5 pb-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">TARGET</span>
+              <p class="text-gray-300 text-sm mt-0.5 font-medium">반도체 입문자 및 전공 기초 확립 희망자</p>
+            </div>
+
+            <div class="mt-6 space-y-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">PROGRAM TIMELINE</span>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 1. 반도체공정 및 설비기초</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">반도체의 물리적 특성을 이해하고 기본 공정과 설비를 학습</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 2. 반도체소자 및 공정기초</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">DIODE, TRANSISTOR, FET 등 기본 소자 동작 및 제작 방식 학습</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/5">
+            <span class="text-[10px] uppercase font-tech text-gray-400 block mb-3">BENEFITS & SPECS</span>
+            <ul class="space-y-2">
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">각 과목 C학점 이상 시 이수 조건 충족</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">반도체 산업 필수 입문 지식 습득</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">기초 전공 역량 강화 및 중급 연계 지원</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2: 중급 설비/장비 마이크로디그리 -->
+        <div class="group flex flex-col justify-between rounded-3xl bg-spaceNavy-light/40 backdrop-blur-sm border border-white/10 p-8 hover:border-neonCyan/80 hover:shadow-[0_0_25px_rgba(6,182,212,0.15)] transition-all duration-300 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-white/20 to-transparent group-hover:via-neonCyan transition-all duration-300"></div>
+          <div>
+            <div class="flex items-start justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-spaceNavy-dark/80 border border-white/5 flex items-center justify-center shadow-inner group-hover:border-neonCyan/30 transition-colors">
+                <i data-lucide="zap" class="w-8 h-8 text-neonCyan"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-400 font-tech group-hover:text-neonCyan transition-colors">02</span>
+            </div>
+            
+            <div class="mt-6">
+              <span class="text-xs text-neonCyan font-bold uppercase tracking-wider font-tech">중급 & 장비 실무 패스</span>
+              <h3 class="text-xl md:text-2xl font-black text-white mt-1 group-hover:text-neonCyan transition-colors flex items-center gap-1.5">
+                설비/장비 엔지니어링
+                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity text-neonCyan"></i>
+              </h3>
+              <span class="inline-block mt-2 text-xs font-semibold px-2.5 py-1 rounded bg-spaceNavy/5 border border-white/10 text-gray-400">
+                중급 4개 트랙 | 오프라인 실무 몰입
+              </span>
+            </div>
+
+            <div class="mt-6 border-b border-white/5 pb-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">TARGET</span>
+              <p class="text-gray-300 text-sm mt-0.5 font-medium">반도체 설비 제어 및 유지보수 직무 희망자</p>
+            </div>
+
+            <div class="mt-6 space-y-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">PROGRAM TIMELINE</span>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 1. 설비자동화 및 장비제어</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">PLC/PC기반 제어 및 캡스톤 디자인을 통한 설비 메커니즘 분석</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 2. 설비운용 및 공압제어</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">반도체 설비 실습, 제조공정 및 공압제어 시스템 운용</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 3. 유지보수 몰입형 실무</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">위험물관리 및 협동로봇/PLC 실무 인증 기반 직무 배양</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/5">
+            <span class="text-[10px] uppercase font-tech text-gray-400 block mb-3">BENEFITS & SPECS</span>
+            <ul class="space-y-2">
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">4개 교과목 & 10학점 이상 이수 인증</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">데이터 분석 및 장비 최적화 기술력 함양</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">장비 제조 및 설비 유지보수 분야 취업 연계</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3: 중급 설계/공정 마이크로디그리 -->
+        <div class="group flex flex-col justify-between rounded-3xl bg-spaceNavy-light/40 backdrop-blur-sm border border-white/10 p-8 hover:border-neonCyan/80 hover:shadow-[0_0_25px_rgba(59,130,246,0.15)] transition-all duration-300 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-white/20 to-transparent group-hover:via-neonCyan transition-all duration-300"></div>
+          <div>
+            <div class="flex items-start justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-spaceNavy-dark/80 border border-white/5 flex items-center justify-center shadow-inner group-hover:border-neonCyan/30 transition-colors">
+                <i data-lucide="award" class="w-8 h-8 text-electricBlue"></i>
+              </div>
+              <span class="text-xs font-bold text-gray-400 font-tech group-hover:text-neonCyan transition-colors">03</span>
+            </div>
+            
+            <div class="mt-6">
+              <span class="text-xs text-neonCyan font-bold uppercase tracking-wider font-tech">중급 & 설계/분석 패스</span>
+              <h3 class="text-xl md:text-2xl font-black text-white mt-1 group-hover:text-neonCyan transition-colors flex items-center gap-1.5">
+                설계/공정 측정분석
+                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity text-neonCyan"></i>
+              </h3>
+              <span class="inline-block mt-2 text-xs font-semibold px-2.5 py-1 rounded bg-spaceNavy/5 border border-white/10 text-gray-400">
+                중급 2개 트랙 | 정밀 분석 및 검증
+              </span>
+            </div>
+
+            <div class="mt-6 border-b border-white/5 pb-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">TARGET</span>
+              <p class="text-gray-300 text-sm mt-0.5 font-medium">레이아웃 설계 및 공정 측정/분석 직무 희망자</p>
+            </div>
+
+            <div class="mt-6 space-y-4">
+              <span class="text-[10px] uppercase font-tech text-gray-400 block">PROGRAM TIMELINE</span>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 1. 레이아웃 설계 실무</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">전자회로 및 집적회로설계 기반의 소자 성능 최적화</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 2. 공정 측정 및 소자 분석</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">반도체 특성 실험 및 종합설계를 통한 품질 개선 분석</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-1.5 h-1.5 rounded-full bg-neonCyan mt-1.5 shrink-0"></div>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Track 3. 설계/장비 몰입형 실습</h4>
+                  <p class="text-[11px] text-gray-400 font-light mt-0.5 leading-relaxed">레이아웃설계 및 공정장비 실무 경험으로 정밀 직무능력 배양</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/5">
+            <span class="text-[10px] uppercase font-tech text-gray-400 block mb-3">BENEFITS & SPECS</span>
+            <ul class="space-y-2">
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">4개 교과목 & 10학점 이상 이수 인증</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">품질 개선 및 공정기술 개발 특화 포트폴리오</span>
+              </li>
+              <li class="flex items-center gap-2 text-xs text-gray-300">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-neonCyan shrink-0"></i>
+                <span class="font-light">설계 성능 및 안정성 최적화 전문 역량 검증</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== FACILITIES SHOWCASE ==================== -->
+  <section id="facilities" class="relative py-24 bg-spaceNavy-dark overflow-hidden border-t border-white/5">
+    <div class="absolute top-1/3 right-0 w-[500px] h-[500px] rounded-full bg-neonCyan/5 blur-[150px] pointer-events-none"></div>
+    <div class="absolute bottom-1/3 left-0 w-[500px] h-[500px] rounded-full bg-electricBlue/5 blur-[150px] pointer-events-none"></div>
+
+    <div class="container mx-auto px-6 max-w-6xl relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <span class="text-xs font-bold tracking-widest text-neonCyan uppercase font-tech">FACILITIES SHOWCASE</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-2">현장과 동일한 하이테크 인프라</h2>
+        <div class="w-20 h-1 bg-gradient-to-r from-electricBlue to-neonCyan mx-auto mt-4 rounded-full"></div>
+        <p class="text-gray-400 text-sm md:text-base mt-4 max-w-xl mx-auto font-light">
+          고가의 반도체 장비와 대학 보유 클린룸 시설을 활용하여 실제 산업 현장에서 사용되는 스펙의 하이테크 실습 환경을 전면 지원합니다.
+        </p>
+      </div>
+
+      <!-- Parallax Items Stack -->
+      <div class="flex flex-col gap-16 md:gap-28">
+        
+        <!-- Facility Item 1 -->
+        <div class="parallax-item flex flex-col lg:flex-row items-center gap-12 lg:gap-20 py-12 min-h-[500px] relative">
+          <!-- Image Box (Left) -->
+          <div class="w-full lg:w-1/2 aspect-[4/3] rounded-3xl overflow-hidden border border-white/10 relative shadow-2xl group neon-glow-cyan">
+            <div class="absolute inset-0 bg-gradient-to-t from-spaceNavy/50 via-transparent to-transparent z-10 pointer-events-none"></div>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000" alt="Automation Lab" class="parallax-img w-full h-[120%] object-cover absolute -top-[10%] left-0 transition-transform duration-500 group-hover:scale-110">
+            <div class="absolute top-4 left-4 z-20 px-3 py-1 bg-spaceNavy-dark/80 backdrop-blur-md rounded-full border border-neonCyan/30 text-neonCyan text-[10px] uppercase font-tech tracking-widest">
+              Live Facility View
+            </div>
+          </div>
+          <!-- Content Box (Right) -->
+          <div class="w-full lg:w-1/2 flex flex-col justify-center text-left">
+            <div class="inline-flex items-center gap-2 text-neonCyan font-bold text-xs uppercase tracking-wider font-tech mb-3">
+              <i data-lucide="shield" class="w-4 h-4"></i> Semiconductor Facility Spec
+            </div>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-white leading-tight">장비 자동화 및 제어 실습실</h3>
+            <p class="text-neonCyan text-sm font-semibold tracking-wide mt-1">PLC/PC 제어 및 협동로봇 오퍼레이션 실무</p>
+            <p class="text-gray-400 text-sm md:text-base mt-4 leading-relaxed font-light">
+              반도체 장비 자동화의 핵심인 PLC(Programmable Logic Controller)와 마이크로컨트롤러, PC 기반 제어 시스템을 다룹니다. 하드웨어 회로 구성부터 소프트웨어 프로그래밍까지 장비의 두뇌를 설계하고 제어하는 역량을 기릅니다.
+            </p>
+            
+            <div class="mt-8 bg-spaceNavy-light/30 backdrop-blur-sm border border-white/5 p-6 rounded-2xl">
+              <span class="text-[10px] text-gray-400 font-tech uppercase block mb-3">Equipment Specs</span>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Control Systems</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">PLC 및 PC 기반 제어 모듈</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Embedded Design</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">마이크로컨트롤러 실습 키트</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Robotics</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">협동로봇 오퍼레이션 장비</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Capstone Design</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">창의과제 자동화 종합 설계</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Facility Item 2 -->
+        <div class="parallax-item flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-20 py-12 min-h-[500px] relative">
+          <!-- Image Box (Right) -->
+          <div class="w-full lg:w-1/2 aspect-[4/3] rounded-3xl overflow-hidden border border-white/10 relative shadow-2xl group neon-glow-cyan">
+            <div class="absolute inset-0 bg-gradient-to-t from-spaceNavy/50 via-transparent to-transparent z-10 pointer-events-none"></div>
+            <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&q=80&w=1000" alt="Maintenance Lab" class="parallax-img w-full h-[120%] object-cover absolute -top-[10%] left-0 transition-transform duration-500 group-hover:scale-110">
+            <div class="absolute top-4 left-4 z-20 px-3 py-1 bg-spaceNavy-dark/80 backdrop-blur-md rounded-full border border-neonCyan/30 text-neonCyan text-[10px] uppercase font-tech tracking-widest">
+              Live Facility View
+            </div>
+          </div>
+          <!-- Content Box (Left) -->
+          <div class="w-full lg:w-1/2 flex flex-col justify-center text-left">
+            <div class="inline-flex items-center gap-2 text-neonCyan font-bold text-xs uppercase tracking-wider font-tech mb-3">
+              <i data-lucide="shield" class="w-4 h-4"></i> Semiconductor Facility Spec
+            </div>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-white leading-tight">설비 운용 및 유지보수 Lab</h3>
+            <p class="text-neonCyan text-sm font-semibold tracking-wide mt-1">공압 제어 시스템 및 장비 트러블슈팅</p>
+            <p class="text-gray-400 text-sm md:text-base mt-4 leading-relaxed font-light">
+              반도체 장비를 실제로 구동하는 공압 제어 시스템과 기구적 메커니즘을 심도 있게 학습합니다. 실제 장비 운용 과정에서 발생할 수 있는 이상 상태를 진단하고 유지보수하는 실무 현장형 인프라가 구축되어 있습니다.
+            </p>
+            
+            <div class="mt-8 bg-spaceNavy-light/30 backdrop-blur-sm border border-white/5 p-6 rounded-2xl">
+              <span class="text-[10px] text-gray-400 font-tech uppercase block mb-3">Equipment Specs</span>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Pneumatic System</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">공압 제어 및 구동 실습 장비</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Facility Operation</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">반도체 설비 운용 시뮬레이터</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Maintenance</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">장비 분해/조립 및 트러블슈팅</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Safety Control</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">위험물 관리 및 안전 실무 장비</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Facility Item 3 -->
+        <div class="parallax-item flex flex-col lg:flex-row items-center gap-12 lg:gap-20 py-12 min-h-[500px] relative">
+          <!-- Image Box (Left) -->
+          <div class="w-full lg:w-1/2 aspect-[4/3] rounded-3xl overflow-hidden border border-white/10 relative shadow-2xl group neon-glow-cyan">
+            <div class="absolute inset-0 bg-gradient-to-t from-spaceNavy/50 via-transparent to-transparent z-10 pointer-events-none"></div>
+            <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&q=80&w=1000" alt="Inspection SEM" class="parallax-img w-full h-[120%] object-cover absolute -top-[10%] left-0 transition-transform duration-500 group-hover:scale-110">
+            <div class="absolute top-4 left-4 z-20 px-3 py-1 bg-spaceNavy-dark/80 backdrop-blur-md rounded-full border border-neonCyan/30 text-neonCyan text-[10px] uppercase font-tech tracking-widest">
+              Live Facility View
+            </div>
+          </div>
+          <!-- Content Box (Right) -->
+          <div class="w-full lg:w-1/2 flex flex-col justify-center text-left">
+            <div class="inline-flex items-center gap-2 text-neonCyan font-bold text-xs uppercase tracking-wider font-tech mb-3">
+              <i data-lucide="shield" class="w-4 h-4"></i> Semiconductor Facility Spec
+            </div>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-white leading-tight">레이아웃 설계 및 소자 분석실</h3>
+            <p class="text-neonCyan text-sm font-semibold tracking-wide mt-1">EDA 툴 기반 회로 설계 및 반도체 특성 분석</p>
+            <p class="text-gray-400 text-sm md:text-base mt-4 leading-relaxed font-light">
+              산업계에서 실제로 사용되는 EDA(전자 설계 자동화) 소프트웨어를 활용하여 집적회로의 레이아웃을 직접 설계합니다. 또한, 전자회로 시뮬레이터 및 소자 특성 실험 장비를 통해 정밀한 측정과 검증 실무를 배양합니다.
+            </p>
+            
+            <div class="mt-8 bg-spaceNavy-light/30 backdrop-blur-sm border border-white/5 p-6 rounded-2xl">
+              <span class="text-[10px] text-gray-400 font-tech uppercase block mb-3">Equipment Specs</span>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Design Tools</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">산업 표준 EDA 및 시뮬레이터</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Layout Design</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">집적회로 및 전자회로 설계 환경</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Verification</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">Layout vs Schematic (LVS/DRC)</span>
+                </div>
+                <div class="border-l-2 border-neonCyan/40 pl-3">
+                  <span class="text-[10px] text-gray-400 font-tech block uppercase">Measurement Lab</span>
+                  <span class="text-xs md:text-sm text-white font-bold mt-0.5 block">반도체 소자 특성 파라미터 분석</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== NOTICE BOARD SECTION (FIREBASE) ==================== -->
+  <section id="board" class="relative py-24 bg-spaceNavy border-t border-white/10">
+    <div class="container mx-auto px-6 max-w-4xl relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">게시판 및 Q&A</h2>
+        <p class="text-gray-400 text-sm md:text-base mt-3 max-w-xl mx-auto font-light">
+          사업단 공지사항을 확인하고 자유롭게 질문을 남겨주세요.
+        </p>
+      </div>
+
+      <div class="bg-spaceNavy-light rounded-2xl border border-white/10 p-6 md:p-8 shadow-xl">
+        <!-- Input Form -->
+        <form id="board-form" class="mb-8 flex flex-col gap-4">
+          <div class="flex flex-col md:flex-row gap-4">
+            <input type="text" id="board-name" placeholder="작성자" required class="w-full md:w-1/4 bg-spaceNavy-dark border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-neonCyan transition-colors">
+            <input type="text" id="board-title" placeholder="제목을 입력하세요" required class="w-full md:w-3/4 bg-spaceNavy-dark border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-neonCyan transition-colors">
+          </div>
+          <textarea id="board-content" placeholder="내용을 입력하세요..." required rows="3" class="w-full bg-spaceNavy-dark border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-neonCyan transition-colors resize-none"></textarea>
+          <div class="flex justify-end">
+            <button type="submit" class="px-6 py-2.5 bg-electricBlue hover:bg-neonCyan text-white text-sm font-bold rounded-lg transition-colors shadow-[0_0_15px_rgba(6,182,212,0.3)]">
+              등록하기
+            </button>
+          </div>
+        </form>
+
+        <!-- Board List -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-center">
+            <thead class="text-gray-400 border-b border-white/10">
+              <tr>
+                <th class="py-3 px-2 font-medium w-16">번호</th>
+                <th class="py-3 px-4 font-medium text-left">제목</th>
+                <th class="py-3 px-4 font-medium w-32">작성자</th>
+                <th class="py-3 px-4 font-medium w-32">작성일</th>
+              </tr>
+            </thead>
+            <tbody id="board-list" class="text-gray-300 divide-y divide-white/5">
+              <tr><td colspan="4" class="py-8 text-center text-gray-500">데이터를 불러오는 중입니다...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- ==================== REGISTRATION SECTION ==================== -->
+  <section id="registration" class="relative py-24 bg-white border-t border-gray-200">
+    <div class="container mx-auto px-6 max-w-6xl relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">교육과정 신청</h2>
+        <p class="text-gray-600 text-sm md:text-base mt-3 max-w-xl mx-auto font-light">
+          각 교육과정별 신청 현황 및 접수 기간을 확인하고 지원하실 수 있습니다.
+        </p>
+      </div>
+
+      <!-- Tabs Navigation -->
+      <div class="flex flex-col sm:flex-row border border-gray-200 bg-gray-50 mb-8 rounded-lg overflow-hidden">
+        <button onclick="switchTab('microdegree')" id="tab-microdegree" class="flex-1 py-4 text-center font-bold text-sm transition-colors bg-blue-800 text-white">
+          마이크로디그리 과정
+        </button>
+        <button onclick="switchTab('immersive')" id="tab-immersive" class="flex-1 py-4 text-center font-bold text-sm transition-colors text-gray-600 hover:bg-gray-100 border-l border-gray-200">
+          몰입형 교육과정
+        </button>
+        <button onclick="switchTab('other')" id="tab-other" class="flex-1 py-4 text-center font-bold text-sm transition-colors text-gray-600 hover:bg-gray-100 border-l border-gray-200">
+          기타 교육과정
+        </button>
+      </div>
+
+      <!-- Tab Content: Microdegree -->
+      <div id="content-microdegree" class="overflow-x-auto block">
+        <table class="w-full min-w-[900px] text-sm text-center border-t-2 border-gray-900">
+          <thead class="bg-gray-50 border-b border-gray-200 text-gray-700 font-semibold text-xs">
+            <tr>
+              <th class="py-4 px-2">No</th>
+              <th class="py-4 px-2">운영연도</th>
+              <th class="py-4 px-2">개설 학과</th>
+              <th class="py-4 px-4">교육과정</th>
+              <th class="py-4 px-2">과정등급</th>
+              <th class="py-4 px-4">접수기간</th>
+              <th class="py-4 px-2">정원</th>
+              <th class="py-4 px-2">신청인원</th>
+              <th class="py-4 px-2">진행현황</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-600 divide-y divide-gray-100">
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">1</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체설비설계</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">고급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">238</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">2</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체장비S/W운용</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">고급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">237</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">3</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">반도체전자공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체공정측정분석</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-27 17:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">172</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">4</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">반도체전자공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체레이아웃설계</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-27 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">171</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">5</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체설비유지보수</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">237</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">6</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체설비운용</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">235</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">7</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체장비제어</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">240</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">8</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체설비자동화</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">239</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">9</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">반도체전자공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체소자 및 공정기초</td>
+              <td class="py-4 px-2"><span class="bg-cyan-500 text-white text-[10px] px-2 py-1 rounded">초급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-27 17:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">121</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors border-b border-gray-200">
+              <td class="py-4 px-2">10</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2"><span class="bg-blue-800 text-white text-[10px] px-2 py-1 rounded">자동화공학과</span></td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체공정 및 설비기초</td>
+              <td class="py-4 px-2"><span class="bg-cyan-500 text-white text-[10px] px-2 py-1 rounded">초급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-03-05 12:00<br>~ 2026-03-26 12:00</td>
+              <td class="py-4 px-2">500</td>
+              <td class="py-4 px-2">237</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab Content: Immersive -->
+      <div id="content-immersive" class="overflow-x-auto hidden">
+        <table class="w-full min-w-[900px] text-sm text-center border-t-2 border-gray-900">
+          <thead class="bg-gray-50 border-b border-gray-200 text-gray-700 font-semibold text-xs">
+            <tr>
+              <th class="py-4 px-2">No</th>
+              <th class="py-4 px-2">운영연도</th>
+              <th class="py-4 px-4">교육과정</th>
+              <th class="py-4 px-2">과정등급</th>
+              <th class="py-4 px-4">참여기업</th>
+              <th class="py-4 px-4">접수기간</th>
+              <th class="py-4 px-2">정원</th>
+              <th class="py-4 px-2">신청인원</th>
+              <th class="py-4 px-2">진행현황</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-600 divide-y divide-gray-100">
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">1</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">도면 이해 및 SolidWorks 실무</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">(주)이엑스솔루션</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-08-03 10:00</td>
+              <td class="py-4 px-2">30</td>
+              <td class="py-4 px-2">69</td>
+              <td class="py-4 px-2"><button onclick="openModal()" class="bg-blue-500 hover:bg-blue-600 text-white text-xs px-5 py-1.5 rounded shadow-sm transition-colors">접수중</button></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">2</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">협동 로봇 오퍼레이션 실무</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">두산로보틱스(주)</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-07-20 10:00</td>
+              <td class="py-4 px-2">24</td>
+              <td class="py-4 px-2">66</td>
+              <td class="py-4 px-2"><button onclick="openModal()" class="bg-blue-500 hover:bg-blue-600 text-white text-xs px-5 py-1.5 rounded shadow-sm transition-colors">접수중</button></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">3</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체장비기구설계실무</td>
+              <td class="py-4 px-2"><span class="bg-orange-500 text-white text-[10px] px-2 py-1 rounded">고급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">(주)이엑스솔루션</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-07-06 12:00</td>
+              <td class="py-4 px-2">30</td>
+              <td class="py-4 px-2">53</td>
+              <td class="py-4 px-2"><button onclick="openModal()" class="bg-blue-500 hover:bg-blue-600 text-white text-xs px-5 py-1.5 rounded shadow-sm transition-colors">접수중</button></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">4</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체 공정 장비 실무</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">디지털트레이드</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-06-01 23:59</td>
+              <td class="py-4 px-2">30</td>
+              <td class="py-4 px-2">50</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">5</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체 레이아웃 설계 실무</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">(주)아나패스</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-06-01 23:59</td>
+              <td class="py-4 px-2">20</td>
+              <td class="py-4 px-2">50</td>
+              <td class="py-4 px-2"><span class="bg-gray-700 text-white text-xs px-3 py-1.5 rounded shadow-sm">접수마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors border-b border-gray-200">
+              <td class="py-4 px-2">6</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-4 font-medium text-gray-800">반도체 위험물 관리 실무</td>
+              <td class="py-4 px-2"><span class="bg-green-500 text-white text-[10px] px-2 py-1 rounded">중급</span></td>
+              <td class="py-4 px-4 text-xs text-gray-500">태민과학</td>
+              <td class="py-4 px-4 text-xs text-gray-500 tracking-tighter">2026-05-27 13:00<br>~ 2026-06-23 11:00</td>
+              <td class="py-4 px-2">30</td>
+              <td class="py-4 px-2">67</td>
+              <td class="py-4 px-2"><button onclick="openModal()" class="bg-blue-500 hover:bg-blue-600 text-white text-xs px-5 py-1.5 rounded shadow-sm transition-colors">접수중</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab Content: Other -->
+      <div id="content-other" class="overflow-x-auto hidden">
+        <table class="w-full min-w-[900px] text-sm text-center border-t-2 border-gray-900">
+          <thead class="bg-gray-50 border-b border-gray-200 text-gray-700 font-semibold text-xs">
+            <tr>
+              <th class="py-4 px-2">No</th>
+              <th class="py-4 px-2">학년도</th>
+              <th class="py-4 px-2">학기</th>
+              <th class="py-4 px-4">영역</th>
+              <th class="py-4 px-4 text-left">프로그램명</th>
+              <th class="py-4 px-2">진행현황</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-600 divide-y divide-gray-100">
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">12</td>
+              <td class="py-4 px-2">2026</td>
+              <td class="py-4 px-2">1학기</td>
+              <td class="py-4 px-4">캡스톤디자인</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">캡스톤디자인 경진대회</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">11</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">현장견학</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">2025년 부트캠프사업 해외기업탐방 및 전시회 참관</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">10</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">멘토링 특강</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">반도체 분야 Career Fair 프로그램</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">9</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">캡스톤디자인</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">창의과제(캡스톤디자인) 경진대회</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">8</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">멘토링 특강</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">자신감 UP! 반도체 취UP! 프로그램</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">7</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">취업캠프</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">ROUND UP!(합동캠프)</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">6</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">현장견학</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">반도체 대전(SEDEX 2025) 현장견학</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">5</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">2학기</td>
+              <td class="py-4 px-4">멘토링 특강</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">램리서치코리아 채용설명회</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">4</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">1학기</td>
+              <td class="py-4 px-4">멘토링 특강</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">램리서치매뉴팩춰링코리아 취업설명회</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">3</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">1학기</td>
+              <td class="py-4 px-4">캡스톤디자인</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">캡스톤디자인 경진대회</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors">
+              <td class="py-4 px-2">2</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">1학기</td>
+              <td class="py-4 px-4">현장견학</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">(주)이오테크닉스 반도체 교육시설 현장견학</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+            <tr class="hover:bg-gray-50 transition-colors border-b border-gray-200">
+              <td class="py-4 px-2">1</td>
+              <td class="py-4 px-2">2025</td>
+              <td class="py-4 px-2">1학기</td>
+              <td class="py-4 px-4">멘토링 특강</td>
+              <td class="py-4 px-4 text-left font-medium text-gray-800">캡스톤디자인 산업체 멘토링 프로그램</td>
+              <td class="py-4 px-2"><span class="border border-blue-800 text-blue-800 bg-white text-xs px-4 py-1.5 rounded shadow-sm font-semibold">마감</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab Script -->
+      <script>
+        function switchTab(tabId) {
+          document.getElementById('content-microdegree').classList.add('hidden');
+          document.getElementById('content-immersive').classList.add('hidden');
+          document.getElementById('content-other').classList.add('hidden');
+          
+          const tabs = ['tab-microdegree', 'tab-immersive', 'tab-other'];
+          tabs.forEach(id => {
+            const el = document.getElementById(id);
+            if(id === 'tab-microdegree') {
+              el.className = "flex-1 py-4 text-center font-bold text-sm transition-colors text-gray-600 hover:bg-gray-100";
+            } else {
+              el.className = "flex-1 py-4 text-center font-bold text-sm transition-colors text-gray-600 hover:bg-gray-100 border-l border-gray-200";
+            }
+          });
+
+          document.getElementById('content-' + tabId).classList.remove('hidden');
+          
+          const activeTab = document.getElementById('tab-' + tabId);
+          activeTab.className = "flex-1 py-4 text-center font-bold text-sm transition-colors bg-blue-800 text-white border-none";
+        }
+      </script>
+
+    </div>
+  </section>
+
+
+  <!-- ==================== FLOATING CTA SYSTEM ==================== -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <button onclick="openModal()" class="relative px-6 py-4 rounded-full bg-gradient-to-r from-electricBlue to-neonCyan text-white font-extrabold text-sm md:text-base tracking-wide flex items-center gap-2 border border-neonCyan/40 shadow-[0_0_20px_rgba(6,182,212,0.4)] hover:shadow-[0_0_30px_rgba(6,182,212,0.8)] neon-pulse-active hover:scale-105 transition-all duration-300 active:scale-95">
+      <span class="animate-pulse">🚀</span>
+      2026 하계 지원하기
+    </button>
+  </div>
+
+  <!-- Registration Slide Modal (Overlay) -->
+  <div id="apply-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
+    <!-- Modal Backdrop -->
+    <div onclick="closeModal()" class="absolute inset-0 bg-spaceNavy-dark/85 backdrop-blur-md"></div>
+
+    <!-- Modal Content Panel -->
+    <div class="bg-spaceNavy-light border border-white/10 w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl relative z-10 p-8 md:p-10 neon-glow-cyan transition-all transform duration-300 scale-95 opacity-0">
+      
+      <!-- Close icon -->
+      <button onclick="closeModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white p-1 rounded-full hover:bg-spaceNavy/5 transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Form View -->
+      <div id="modal-form-view">
+        <div class="mb-6">
+          <span class="text-neonCyan font-bold text-xs tracking-widest uppercase font-tech">Application Form</span>
+          <h3 class="text-2xl font-black text-white mt-1">NEXT-GEN 부트캠프 간편 지원</h3>
+          <p class="text-gray-400 text-xs mt-1.5 font-light">
+            간단한 학업 정보 입력을 통해 하계 집중 교육과정 선발 평가 신청이 완료됩니다.
+          </p>
+        </div>
+
+        <form id="bootcamp-form" onsubmit="submitForm(event)" class="space-y-5">
+          <div>
+            <label class="text-xs text-gray-400 font-semibold block mb-1.5">이름</label>
+            <input type="text" id="form-name" required placeholder="이름을 입력하세요" class="w-full bg-spaceNavy border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-neonCyan transition-colors">
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="text-xs text-gray-400 font-semibold block mb-1.5">연락처</label>
+              <input type="tel" id="form-phone" required placeholder="010-0000-0000" class="w-full bg-spaceNavy border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-neonCyan transition-colors">
+            </div>
+            <div>
+              <label class="text-xs text-gray-400 font-semibold block mb-1.5">이메일 주소</label>
+              <input type="email" id="form-email" required placeholder="name@example.com" class="w-full bg-spaceNavy border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-neonCyan transition-colors">
+            </div>
+          </div>
+
+          <div>
+            <label class="text-xs text-gray-400 font-semibold block mb-1.5">소속 대학 및 학과(전공)</label>
+            <input type="text" id="form-major" required placeholder="예: 동양미래대학교 반도체공학과" class="w-full bg-spaceNavy border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-neonCyan transition-colors">
+          </div>
+
+          <div>
+            <label class="text-xs text-gray-400 font-semibold block mb-1.5">희망 교육 과정(트랙)</label>
+            <select id="form-track" class="w-full bg-spaceNavy border border-white/10 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-neonCyan transition-colors">
+              <option value="design">반도체 회로 설계 몰입형 실무 Track</option>
+              <option value="equipment">반도체 장비 엔지니어링 몰입형 실무 Track</option>
+              <option value="microdegree">반도체 마이크로디그리 연계 Track</option>
+            </select>
+          </div>
+
+          <div class="pt-2">
+            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-electricBlue to-neonCyan text-white font-extrabold text-sm tracking-wider hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+              지원서 제출하기 <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Success View -->
+      <div id="modal-success-view" class="hidden text-center py-10 flex flex-col items-center justify-center">
+        <div class="w-16 h-16 rounded-full bg-neonCyan/10 border border-neonCyan/30 flex items-center justify-center text-neonCyan mb-6">
+          <i data-lucide="check-circle" class="w-8 h-8"></i>
+        </div>
+        <h3 class="text-2xl font-black text-white">지원서 제출이 완료되었습니다!</h3>
+        <p class="text-gray-400 text-sm mt-3 max-w-xs mx-auto leading-relaxed">
+          선발 심사 절차 및 면접 일정 안내는 작성해주신 연락처와 이메일을 통해 개별 안내드립니다.
+        </p>
+        <button onclick="closeModal()" class="mt-8 px-6 py-3 rounded-xl bg-spaceNavy border border-white/10 hover:border-white/20 text-gray-300 font-semibold text-sm transition-all flex items-center gap-1.5">
+          확인 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-spaceNavy-dark border-t border-white/5 pt-16 pb-8 text-gray-400 text-xs md:text-sm relative z-10">
+    <div class="container mx-auto px-6 max-w-6xl">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 pb-12 border-b border-white/5">
+        
+        <!-- Brand -->
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 text-white font-extrabold text-lg tracking-wider mb-4 font-tech">
+            <i data-lucide="cpu" class="w-5 h-5 text-neonCyan animate-pulse-slow"></i>
+            NEXT-GEN <span class="text-neonCyan">반도체 부트캠프</span>
+          </div>
+          <p class="text-gray-400 font-light max-w-sm leading-relaxed mb-6">
+            동양미래대학교 반도체 인재양성 사업단에서 주관하는 집중 교육 프로그램으로, 
+            실무형 인재 육성을 통한 취업 성공의 허브 역할을 수행합니다.
+          </p>
+        </div>
+
+        <!-- Col 1 -->
+        <div>
+          <span class="text-[10px] uppercase font-tech font-bold text-gray-400 tracking-widest block mb-4">교육 프로그램</span>
+          <ul class="space-y-2.5 font-light">
+            <li><a href="#recommend" class="hover:text-neonCyan transition-colors">나의 트랙 찾기</a></li>
+            <li><a href="#curriculum" class="hover:text-neonCyan transition-colors">마이크로디그리 과정</a></li>
+            <li><a href="#curriculum" class="hover:text-neonCyan transition-colors">몰입형 실무 과정</a></li>
+            <li><a href="#facilities" class="hover:text-neonCyan transition-colors">FAB 클린룸 시설 소개</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2 -->
+        <div>
+          <span class="text-[10px] uppercase font-tech font-bold text-gray-400 tracking-widest block mb-4">법적 고지 & 문의</span>
+          <ul class="space-y-2.5 font-light">
+            <li><a href="#" class="text-gray-300 hover:text-neonCyan font-normal transition-colors">개인정보처리방침</a></li>
+            <li><a href="#" class="hover:text-neonCyan transition-colors">이용약관</a></li>
+            <li><a href="#" class="hover:text-neonCyan transition-colors">동양미래대학교 홈페이지</a></li>
+            <li><a href="#" class="hover:text-neonCyan transition-colors">찾아오시는 길</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Campus Map & University detail -->
+      <div class="pt-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 font-light">
+        <div class="space-y-2 text-gray-400">
+          <div class="flex flex-wrap gap-y-2 gap-x-4 items-center">
+            <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-neonCyan"></i> 주소: 서울특별시 구로구 경인로 445 (고척동, 동양미래대학교)</span>
+          </div>
+          <div class="flex flex-wrap gap-y-2 gap-x-4 items-center">
+            <span class="flex items-center gap-1.5"><i data-lucide="phone" class="w-3.5 h-3.5 text-neonCyan"></i> 전화: 02-2610-1700</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="mail" class="w-3.5 h-3.5 text-neonCyan"></i> 이메일: semiconductor@dongyang.ac.kr</span>
+          </div>
+        </div>
+        
+        <div class="text-[11px] text-gray-400 font-tech">
+          © 2026 NEXT-GEN Semiconductor Bootcamp. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==================== LOGIC / ANIMATION SCRIPTS ==================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js";
+    import { getFirestore, collection, addDoc, serverTimestamp, query, orderBy, onSnapshot } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAk-2hCNO6w4JMs-tm67Z4lAlwMCHxfnRU",
+      authDomain: "final-test-c00cc.firebaseapp.com",
+      projectId: "final-test-c00cc",
+      storageBucket: "final-test-c00cc.firebasestorage.app",
+      messagingSenderId: "1066084163524",
+      appId: "1:1066084163524:web:a0bd7f8c50751d38614e91"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const boardForm = document.getElementById('board-form');
+    const boardList = document.getElementById('board-list');
+
+    if(boardForm && boardList) {
+      // 실시간 데이터 불러오기
+      const q = query(collection(db, "posts"), orderBy("createdAt", "desc"));
+      onSnapshot(q, (snapshot) => {
+        boardList.innerHTML = '';
+        if(snapshot.empty) {
+          boardList.innerHTML = '<tr><td colspan="4" class="py-8 text-center text-gray-500">등록된 게시글이 없습니다.</td></tr>';
+          return;
+        }
+        
+        let index = snapshot.size;
+        snapshot.forEach((doc) => {
+          const data = doc.data();
+          const date = data.createdAt ? new Date(data.createdAt.toMillis()).toLocaleDateString() : '방금 전';
+          
+          const tr = document.createElement('tr');
+          tr.className = "hover:bg-white/10 transition-colors cursor-pointer group";
+          tr.innerHTML = `
+            <td class="py-4 px-2 text-gray-400">${index--}</td>
+            <td class="py-4 px-4 text-left font-bold text-white group-hover:text-neonCyan transition-colors">${data.title}</td>
+            <td class="py-4 px-4 text-gray-300 font-medium">${data.author}</td>
+            <td class="py-4 px-4 text-gray-400 text-xs">${date}</td>
+          `;
+          tr.onclick = () => alert(`[${data.title}]\n\n${data.content}\n\n- ${data.author}`);
+          boardList.appendChild(tr);
+        });
+      });
+
+      // 게시글 등록
+      boardForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const author = document.getElementById('board-name').value;
+        const title = document.getElementById('board-title').value;
+        const content = document.getElementById('board-content').value;
+        const submitBtn = boardForm.querySelector('button[type="submit"]');
+        
+        submitBtn.disabled = true;
+        submitBtn.innerText = "등록 중...";
+
+        try {
+          await addDoc(collection(db, "posts"), {
+            author,
+            title,
+            content,
+            createdAt: serverTimestamp()
+          });
+          boardForm.reset();
+          alert("게시글이 성공적으로 등록되었습니다!");
+        } catch (e) {
+          console.error("Error adding document: ", e);
+          alert("게시글 등록 중 오류가 발생했습니다.");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerText = "등록하기";
+        }
+      });
+    }
+  </script>
+  <!-- Custom Script -->
+  <script src="./script.js"></script>
+</body>
+</html>

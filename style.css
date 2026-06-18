@@ -1,0 +1,102 @@
+﻿body {
+  background-color: #0B1120;
+  color: #F3F4F6;
+  font-family: 'Outfit', 'Noto Sans KR', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-tech {
+  font-family: 'Orbitron', 'Noto Sans KR', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #05070D;
+}
+::-webkit-scrollbar-thumb {
+  background: #172033;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
+
+/* Glowing Utilities */
+.neon-glow-cyan {
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.15), 0 0 30px rgba(6, 182, 212, 0.05);
+}
+.neon-border-cyan {
+  border: 1px solid rgba(6, 182, 212, 0.4);
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.1), inset 0 0 8px rgba(6, 182, 212, 0.05);
+}
+.neon-border-cyan-hover:hover {
+  border-color: rgba(6, 182, 212, 0.8);
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.3), inset 0 0 10px rgba(6, 182, 212, 0.1);
+}
+.neon-text-cyan {
+  text-shadow: 0 0 8px rgba(6, 182, 212, 0.5), 0 0 15px rgba(6, 182, 212, 0.1);
+}
+.neon-text-blue {
+  text-shadow: 0 0 8px rgba(59, 130, 246, 0.5), 0 0 15px rgba(59, 130, 246, 0.1);
+}
+
+/* Background Grids */
+.semiconductor-bg {
+  background-image: 
+    linear-gradient(rgba(6, 182, 212, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(6, 182, 212, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-position: center;
+}
+
+/* Circuit drawing animation */
+.circuit-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: drawCircuit 15s linear infinite;
+}
+@keyframes drawCircuit {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Pulse Glow for CTA */
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.4), 0 0 5px rgba(6, 182, 212, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.7), 0 0 10px rgba(6, 182, 212, 0.4);
+  }
+}
+.neon-pulse-active {
+  animation: neonPulse 2s infinite ease-in-out;
+}
+
+/* Typing cursor */
+.typing-cursor::after {
+  content: '|';
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  from, to { color: transparent }
+  50% { color: #06B6D4 }
+}
+
+/* Custom Transitions */
+.transition-fade {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.fade-out {
+  opacity: 0;
+  transform: translateX(-20px);
+  pointer-events: none;
+}
+.fade-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
